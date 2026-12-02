@@ -10,7 +10,7 @@ export const chainFileFetch = async (): Promise<ChainFile | undefined> => {
 
   try {
     const response = await fetch(
-      "https://hgdownload.cse.ucsc.edu/goldenpath/hg38/liftOver/hg38ToHg19.over.chain.gz"
+      "https://hgdownload.soe.ucsc.edu/goldenpath/hg38/liftOver/hg38ToHg19.over.chain.gz"
     );
     const blob = await response.blob();
     const arrayBuffer = await blob.arrayBuffer();
